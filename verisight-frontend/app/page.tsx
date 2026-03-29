@@ -47,7 +47,8 @@ type AuditLog = {
 };
 
 const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") ?? "/api";
+  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") ??
+  "https://verisight-ai-2ej8.onrender.com";
 
 async function readErrorMessage(response: Response, fallback: string) {
   try {
