@@ -3,7 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async rewrites() {
     const backendUrl =
-      process.env.BACKEND_URL?.replace(/\/$/, "") ?? "http://127.0.0.1:8000";
+      process.env.BACKEND_URL?.replace(/\/$/, "") ??
+      "https://verisight-ai-2ej8.onrender.com";
 
     return [
       {
