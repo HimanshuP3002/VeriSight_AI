@@ -1,0 +1,39 @@
+# VeriSight AI root
+
+# Python virtual environments
+.env/
+.venv/
+venv/
+env/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Frontend build output and dependencies
+verisight-frontend/node_modules/
+verisight-frontend/.next/
+verisight-frontend/out/
+verisight-frontend/coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
