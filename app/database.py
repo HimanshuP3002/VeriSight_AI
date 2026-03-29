@@ -12,9 +12,11 @@ except Exception:
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ENV_FILE = PROJECT_ROOT / ".env"
 ENV_EXAMPLE_FILE = PROJECT_ROOT / ".env.example"
+ENV_SOURCE = ENV_EXAMPLE_FILE
 
-if ENV_FILE.exists():
+if ENV_FILE.is_file():
     load_dotenv(ENV_FILE)
+    ENV_SOURCE = ENV_FILE
 else:
     load_dotenv(ENV_EXAMPLE_FILE)
 
@@ -26,7 +28,7 @@ TABLE = os.getenv("SUPABASE_TABLE", "predictions")
 def _ensure_configured() -> None:
     if not SUPABASE_URL or not SUPABASE_KEY:
         raise ValueError(
-            f"Missing SUPABASE_URL or SUPABASE_KEY in {ENV_FILE.name}."
+            f"Missing SUPABASE_URL or SUPABASE_KEY in {ENV_SOURCE.name}."
         )
 
 

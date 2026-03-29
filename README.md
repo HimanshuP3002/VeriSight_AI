@@ -37,3 +37,10 @@ On shell environments:
 cd .\verisight-frontend
 npm run dev
 ```
+
+If the Next.js dev cache gets corrupted, run:
+
+```powershell
+cd .\verisight-frontend
+npm run dev:clean
+```
